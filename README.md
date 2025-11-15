@@ -6,11 +6,6 @@ A sophisticated real-time DDoS detection and mitigation system that leverages So
 
 This project implements an intelligent cybersecurity framework that combines the flexibility of SDN with the power of machine learning to automatically detect and mitigate DDoS attacks in real-time. Unlike traditional detection-only systems, this solution provides immediate automated response capabilities.
 
-## 👨‍💻 Author
-
-**Siri Sanjana S** – [@siri-sanjana](https://github.com/siri-sanjana)  
-📧 sirisanjana.singareddy@gmail.com
-
 ## 🎯 Key Features
 
 - **🚀 Real-time Detection** - Sub-second attack identification using ML models
@@ -139,25 +134,3 @@ This project advances the field of SDN security by:
 - **ISP Networks** - Internet service provider defense
 - **IoT Environments** - Smart device network security
 - **Academic Research** - Cybersecurity education and research
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 🤝 Collaboration
-
-I'm interested in exploring collaborations in:
-- Cybersecurity research
-- Machine learning applications
-- SDN development
-- Network security innovations
-
-## 📧 Contact
-
-For questions, collaborations, or opportunities:  
-📧 [sirisanjana.singareddy@gmail.com](mailto:sirisanjana.singareddy@gmail.com)  
-🔗 [GitHub: @siri-sanjana](https://github.com/siri-sanjana)
-
----
-
-**⭐ Star this repository if you find the research valuable!**
